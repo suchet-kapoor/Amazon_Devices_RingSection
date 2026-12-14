@@ -1,8 +1,10 @@
 # Predator Guard
 
-Predator Guard analyzes a video frame or snapshot, identifies the animal, and estimates its danger based on the farm region, camera zone, and time. Results are saved to the dashboard's detection history.
+Predator Guard analyzes a an open soruce framework which is intially supported for amazon RIng but is soon available for other OpenOSoruce devices and Stream. 
+We help locate neareset olice station, catch animal type and send notification to personal devices. 
+video frame or snapshot, identifies the animal, and estimates its danger based on the farm region, camera zone, and time. Results are saved to the dashboard's detection history.
 
-This demo uses media you provide; it does not connect to Ring devices or Ring device APIs. Animal identification is an estimate, not a substitute for human judgment.
+
 
 What does touch Ring's infrastructure, live: the **Ring Docs** dashboard section queries the **Ring Appstore Knowledge MCP** server (`mcp.json` → `https://knowledge.appstore-mcp.ring.amazon.dev/mcp`) for real-time `search_docs` / `get_doc` answers. The browser only ever calls this app's own `/api/ring-docs` route; the gateway is reached server-side only.
 
